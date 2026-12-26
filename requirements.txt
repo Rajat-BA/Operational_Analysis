@@ -1,5 +1,7 @@
 pandas
-nltk
-scikit-learn
-matplotlib
 openpyxl
+matplotlib
+scipy
+scikit-learn
+vaderSentiment
+jupyter
